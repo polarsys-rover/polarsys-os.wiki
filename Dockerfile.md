@@ -21,8 +21,11 @@ RUN useradd -m user
 USER user
 WORKDIR /home/user
 ```
+Just put this content in a file called `Dockerfile`, and run this to build the container:
 
-Start with:
+    host$ docker build -t poky-build .
+
+And start with:
 
     host$ docker run -it -v /path/to/polarsys-os:/home/user/polarsys-os poky-build
 
