@@ -24,10 +24,10 @@ WORKDIR /home/user
 
 Start with:
 
-    docker run -it -v /path/to/polarsys-os:/home/user/polarsys-os poky-build
+    host$ docker run -it -v /path/to/polarsys-os:/home/user/polarsys-os poky-build
 
 where `/path/to/polarsys-os` is the path to the git repository on your host.  Then use the usual steps:
 
-    $ cd polarsys-os
-    $ source poky/oe-init-build-env
-    $ bitbake polarsys-img
+    container$ cd polarsys-os
+    container$ source poky/oe-init-build-env
+    container$ bitbake polarsys-img
